@@ -63,7 +63,7 @@
     <div class="doc-head">
       <a class="back" href="./"><span aria-hidden="true">←</span> Kembali ke KasirPro</a>
       <h1>Kebijakan Privasi KasirPro</h1>
-      <p class="meta">Terakhir diperbarui: 6 November 2026 · Pengembang: Sandika Dev · Aplikasi: KasirPro (com.sandika.kasirpro)</p>
+      <p class="meta">Terakhir diperbarui: 23 Desember 2026 · Pengembang: Sandika Dev · Aplikasi: KasirPro (com.sandika.kasirpro)</p>
       <nav class="lang-switch" aria-label="Bahasa">
         <a href="#id">Bahasa Indonesia</a>
         <a href="#en">English</a>
@@ -75,7 +75,7 @@
       <ul>
         <li>Data usaha Anda (produk, transaksi, pelanggan, karyawan) <strong>tersimpan di HP Anda</strong> (dan, hanya bila Anda aktifkan, di Google Drive Anda sendiri). Kami tidak punya server dan tidak bisa melihatnya.</li>
         <li>Aplikasi gratis dan menampilkan iklan dari <strong>Google AdMob</strong>, yang dapat memproses ID iklan dan data perangkat.</li>
-        <li>Backup otomatis ke <strong>Google Drive Anda sendiri</strong> bersifat opsional (login Google). Backup disimpan di folder aplikasi tersembunyi milik akun Anda; kami tidak menerima salinannya.</li>
+        <li>Sinkron antar-HP lewat <strong>Google Drive Anda sendiri</strong> bersifat opsional (login Google). Datanya disimpan di folder aplikasi tersembunyi milik akun Anda; kami tidak menerima salinannya.</li>
         <li>Tidak ada pelacakan lokasi oleh aplikasi.</li>
       </ul>
     </div>
@@ -85,31 +85,31 @@
       <p>KasirPro adalah aplikasi kasir offline untuk usaha kecil — warung, kafe, salon, bengkel, konter HP, dan laundry — yang dikembangkan oleh <strong>Sandika Dev</strong>. Halaman ini menjelaskan data apa yang diproses aplikasi dan bagaimana kami menanganinya.</p>
 
       <h2><span class="n">2.</span>Data usaha tersimpan di perangkat Anda</h2>
-      <p>Produk, harga, stok, transaksi, data pelanggan (nama, nomor HP, plat kendaraan, perangkat yang diservis), karyawan beserta komisinya, serta pengaturan toko disimpan <strong>hanya di penyimpanan lokal perangkat</strong> Anda. KasirPro tidak memiliki server dan tidak mengirim data usaha Anda kepada kami maupun pihak lain. Kami tidak dapat melihat, mengakses, atau memulihkan data tersebut.</p>
+      <p>Produk, harga, stok, transaksi, data pelanggan (nama, nomor HP, plat kendaraan, perangkat yang diservis), karyawan beserta komisinya, serta pengaturan toko disimpan <strong>di penyimpanan lokal perangkat</strong> Anda. KasirPro tidak memiliki server dan tidak mengirim data usaha Anda kepada kami. Data hanya keluar dari perangkat bila Anda membagikannya sendiri (bagian 3) atau masuk dengan akun Google (bagian 3a). Kami tidak dapat melihat, mengakses, atau memulihkan data tersebut.</p>
 
       <h2><span class="n">3.</span>Backup, struk, dan berbagi</h2>
       <p>Saat Anda membuat file backup, membagikan struk, tiket dapur, SPK, atau tanda terima servis, file atau teks dibuat di perangkat lalu dibagikan ke tujuan yang <strong>Anda pilih sendiri</strong> (misalnya WhatsApp pelanggan atau aplikasi lain). Tombol <em>WhatsApp</em> membuka WhatsApp dengan nomor pelanggan yang Anda simpan dan teks struk siap kirim; pesan baru terkirim setelah Anda menekan kirim di WhatsApp. Struk yang dicetak dikirim langsung ke printer Bluetooth yang Anda pilih.</p>
 
-      <h2><span class="n">3a.</span>Backup otomatis Google Drive (opsional)</h2>
-      <p>Bila Anda mengaktifkan <em>Backup otomatis Google Drive</em> dan masuk dengan akun Google:</p>
+      <h2><span class="n">3a.</span>Sinkron antar-HP lewat Google Drive (opsional)</h2>
+      <p>Bila Anda masuk dengan akun Google di KasirPro:</p>
       <ul>
-        <li>Data usaha (seperti pada bagian 2, kecuali foto produk) dan pengaturan toko dikirim terenkripsi (HTTPS) ke <strong>folder aplikasi tersembunyi (appDataFolder) di Google Drive akun Anda sendiri</strong>. Hanya KasirPro di perangkat Anda yang dapat membaca folder itu; KasirPro tidak dapat melihat file lain di Drive Anda.</li>
+        <li>Data usaha (seperti pada bagian 2, kecuali foto produk) dan pengaturan toko, beserta nama model HP, dikirim terenkripsi (HTTPS) ke <strong>folder aplikasi tersembunyi (appDataFolder) di Google Drive akun Anda sendiri</strong>. KasirPro di setiap HP yang masuk dengan akun yang sama membaca dan mengubah data itu, sehingga siapa pun yang memakai HP tersebut dapat melihatnya. KasirPro tidak dapat melihat file lain di Drive Anda.</li>
         <li>Izin yang diminta hanya <code>drive.appdata</code>. Alamat email akun disimpan di perangkat untuk menampilkan akun yang sedang masuk.</li>
-        <li>Backup berjalan saat aplikasi dibuka, berkala selama aplikasi terbuka, dan saat aplikasi ditutup. Hanya data yang berubah yang dikirim.</li>
+        <li>Sinkron berjalan saat aplikasi dibuka, berkala selama aplikasi terbuka, dan saat aplikasi ditinggal.</li>
         <li>Data tersebut tidak dikirim ke server kami dan tidak dibagikan ke jaringan iklan. Penyimpanannya tunduk pada <a href="https://policies.google.com/privacy" rel="noopener">Kebijakan Privasi Google</a>.</li>
-        <li>Untuk berhenti: <em>Lainnya → Backup &amp; data → Keluar akun Google</em>. Untuk menghapus backup: Google Drive (web) → Setelan → <em>Kelola aplikasi</em> → KasirPro → <em>Hapus data aplikasi tersembunyi</em>, atau cabut akses KasirPro di <a href="https://myaccount.google.com/permissions" rel="noopener">myaccount.google.com/permissions</a>.</li>
+        <li>Untuk berhenti: <em>Lainnya → Akun &amp; data → Keluar</em>; data yang sudah ada di tiap HP tetap tersimpan di sana. Untuk menghapus data di Google Drive: Google Drive (web) → Setelan → <em>Kelola aplikasi</em> → KasirPro → <em>Hapus data aplikasi tersembunyi</em>, atau cabut akses KasirPro di <a href="https://myaccount.google.com/permissions" rel="noopener">myaccount.google.com/permissions</a>.</li>
       </ul>
 
       <h2><span class="n">4.</span>Izin yang digunakan</h2>
       <ul>
         <li><strong>Kamera</strong> — hanya untuk memindai barcode dan mengambil foto produk ketika Anda memintanya. Gambar diproses dan disimpan di perangkat, tidak diunggah.</li>
-        <li><strong>Internet &amp; ID iklan</strong> — digunakan oleh SDK Google Mobile Ads untuk menampilkan iklan, dan untuk backup Google Drive bila Anda mengaktifkannya. Fitur kasir tetap berjalan tanpa internet.</li>
+        <li><strong>Internet &amp; ID iklan</strong> — digunakan oleh SDK Google Mobile Ads untuk menampilkan iklan, dan untuk sinkron lewat Google Drive bila Anda masuk dengan akun Google. Fitur kasir tetap berjalan tanpa internet.</li>
         <li><strong>Perangkat di sekitar (Bluetooth)</strong> — hanya untuk tersambung ke printer struk Bluetooth yang sudah Anda pasangkan. Tidak digunakan untuk menentukan lokasi.</li>
       </ul>
       <p>KasirPro tidak meminta izin lokasi, kontak, SMS, mikrofon, atau akses penyimpanan bersama.</p>
 
       <h2><span class="n">5.</span>Iklan (Google AdMob)</h2>
-      <p>KasirPro gratis dan didukung iklan native dari Google AdMob. Untuk menampilkan dan mengukur iklan serta mencegah penipuan, SDK Google Mobile Ads dapat mengumpulkan dan memproses:</p>
+      <p>KasirPro gratis dan didukung iklan dari Google AdMob: iklan native, iklan pembuka saat aplikasi dibuka, dan video berhadiah yang hanya diputar bila Anda memilihnya. Untuk menampilkan dan mengukur iklan serta mencegah penipuan, SDK Google Mobile Ads dapat mengumpulkan dan memproses:</p>
       <table>
         <thead><tr><th>Data</th><th>Tujuan</th></tr></thead>
         <tbody>
@@ -126,7 +126,7 @@
       <p>KasirPro ditujukan untuk pelaku usaha dewasa dan tidak ditujukan untuk anak di bawah 13 tahun. Kami tidak dengan sengaja mengumpulkan data anak.</p>
 
       <h2><span class="n">7.</span>Penyimpanan &amp; penghapusan data</h2>
-      <p>Anda dapat menghapus seluruh data usaha melalui <em>Lainnya → Backup &amp; data → Hapus semua data</em>, atau dengan menghapus aplikasi. Backup Google Drive (bila diaktifkan) dihapus melalui Google Drive seperti dijelaskan di bagian 3a. Karena data tidak disimpan di server kami, tidak ada salinan yang tersisa pada kami. Untuk data yang diproses Google terkait iklan, gunakan pengaturan iklan di perangkat Anda.</p>
+      <p>Anda dapat menghapus seluruh data usaha melalui <em>Lainnya → Akun &amp; data → Hapus semua data</em> (berlaku untuk semua HP yang tersambung ke akun yang sama), atau dengan menghapus aplikasi. Data di Google Drive (bila Anda masuk) dihapus melalui Google Drive seperti dijelaskan di bagian 3a. Karena data tidak disimpan di server kami, tidak ada salinan yang tersisa pada kami. Untuk data yang diproses Google terkait iklan, gunakan pengaturan iklan di perangkat Anda.</p>
 
       <h2><span class="n">8.</span>Keamanan</h2>
       <p>Data usaha berada di penyimpanan pribadi aplikasi yang hanya dapat diakses KasirPro. Lindungi perangkat Anda dengan kunci layar dan simpan file backup di tempat yang aman, karena file backup berisi data usaha Anda.</p>
@@ -140,32 +140,32 @@
 
     <article class="card en" id="en" lang="en">
       <h2>Privacy Policy (English)</h2>
-      <p class="muted">Last updated: 6 November 2026 · Developer: Sandika Dev · App: KasirPro (com.sandika.kasirpro)</p>
+      <p class="muted">Last updated: 23 December 2026 · Developer: Sandika Dev · App: KasirPro (com.sandika.kasirpro)</p>
 
       <h2><span class="n">1.</span>Your business data stays on your device</h2>
-      <p>Products, prices, stock, transactions, customer details (name, phone number, vehicle plate, serviced device), staff and commissions, and store settings are stored <strong>only in your device's local storage</strong>. KasirPro has no server and never sends your business data to us or anyone else. We cannot see, access, or recover it.</p>
+      <p>Products, prices, stock, transactions, customer details (name, phone number, vehicle plate, serviced device), staff and commissions, and store settings are stored <strong>in your device's local storage</strong>. KasirPro has no server and never sends your business data to us. It leaves your device only if you share it yourself or sign in with Google (section 2). We cannot see, access, or recover it.</p>
 
       <h2><span class="n">2.</span>Backups and sharing</h2>
       <p>When you create a backup file or share a receipt, kitchen ticket, work order, or repair receipt, the file or text is created on your device and shared to a destination <strong>you choose</strong> (e.g. a customer's WhatsApp). The WhatsApp button opens WhatsApp with the saved customer number and the receipt text; nothing is sent until you tap send. Printed receipts go directly to the Bluetooth printer you selected.</p>
-      <p><strong>Optional Google Drive backup.</strong> If you sign in with Google and turn on automatic backup, your business data (except product photos) and store settings are sent over HTTPS to the <strong>hidden app folder (appDataFolder) in your own Google Drive</strong>, using only the <code>drive.appdata</code> scope. KasirPro cannot see your other Drive files, and the data is never sent to our servers or to ad networks. Your account email is stored on the device to show who is signed in. Backups run when the app opens, periodically while it is open, and when it closes; only changed data is uploaded. Stop by signing out in <em>Backup &amp; data</em>; delete backups in Google Drive → Settings → <em>Manage apps</em> → KasirPro → <em>Delete hidden app data</em>, or revoke access at <a href="https://myaccount.google.com/permissions" rel="noopener">myaccount.google.com/permissions</a>.</p>
+      <p><strong>Optional sync between phones through Google Drive.</strong> If you sign in with Google, your business data (except product photos), store settings and phone model name are sent over HTTPS to the <strong>hidden app folder (appDataFolder) in your own Google Drive</strong>, using only the <code>drive.appdata</code> scope. KasirPro on every phone signed in to the same account reads and updates that data, so anyone using those phones can see it. KasirPro cannot see your other Drive files, and the data is never sent to our servers or to ad networks. Your account email is stored on the device to show who is signed in. Sync runs when the app opens, periodically while it is open, and when you leave it. Stop by signing out in <em>Lainnya → Akun &amp; data</em> (More → Account &amp; data); data already on each phone stays there. Delete the synced data in Google Drive → Settings → <em>Manage apps</em> → KasirPro → <em>Delete hidden app data</em>, or revoke access at <a href="https://myaccount.google.com/permissions" rel="noopener">myaccount.google.com/permissions</a>.</p>
 
       <h2><span class="n">3.</span>Permissions</h2>
       <ul>
         <li><strong>Camera</strong> — only to scan barcodes and take product photos when you ask. Images stay on the device.</li>
-        <li><strong>Internet &amp; advertising ID</strong> — used by the Google Mobile Ads SDK to serve ads, and for Google Drive backup if you turn it on. Cashier features work offline.</li>
+        <li><strong>Internet &amp; advertising ID</strong> — used by the Google Mobile Ads SDK to serve ads, and for Google Drive sync if you sign in. Cashier features work offline.</li>
         <li><strong>Nearby devices (Bluetooth)</strong> — only to connect to a Bluetooth receipt printer you have paired. Never used to derive location.</li>
       </ul>
       <p>KasirPro does not request location, contacts, SMS, microphone, or shared-storage permissions.</p>
 
       <h2><span class="n">4.</span>Advertising (Google AdMob)</h2>
-      <p>KasirPro is free and shows native ads from Google AdMob. To serve and measure ads and prevent fraud, the Google Mobile Ads SDK may collect and process the advertising ID / device identifiers, IP address (approximate location), ad interactions, and device, diagnostic and crash information. This data is processed by Google under the <a href="https://policies.google.com/privacy" rel="noopener">Google Privacy Policy</a> and <a href="https://policies.google.com/technologies/partner-sites" rel="noopener">How Google uses information from partner apps</a>, and is encrypted in transit. Your business data is never shared with ad networks. Ads are never shown on the checkout or payment screens.</p>
+      <p>KasirPro is free and shows ads from Google AdMob: native ads, an app open ad at launch, and rewarded videos that play only if you choose to watch them. To serve and measure ads and prevent fraud, the Google Mobile Ads SDK may collect and process the advertising ID / device identifiers, IP address (approximate location), ad interactions, and device, diagnostic and crash information. This data is processed by Google under the <a href="https://policies.google.com/privacy" rel="noopener">Google Privacy Policy</a> and <a href="https://policies.google.com/technologies/partner-sites" rel="noopener">How Google uses information from partner apps</a>, and is encrypted in transit. Your business data is never shared with ad networks. Ads are never shown on the checkout or payment screens.</p>
       <p>Users in regions that require it (e.g. the EEA, UK and Switzerland) are asked for consent first and can change their choice at any time under <em>Lainnya → Privasi iklan</em> (More → Ad privacy). Anyone can reset or delete their advertising ID in <em>Android Settings → Google → Ads</em>.</p>
 
       <h2><span class="n">5.</span>Children</h2>
       <p>KasirPro is intended for adult business owners and is not directed at children under 13.</p>
 
       <h2><span class="n">6.</span>Data retention and deletion</h2>
-      <p>Delete all business data in <em>Lainnya → Backup &amp; data → Hapus semua data</em> (More → Backup &amp; data → Delete all data) or by uninstalling the app; delete Google Drive backups as described above. No copy remains with us because we never receive it.</p>
+      <p>Delete all business data in <em>Lainnya → Akun &amp; data → Hapus semua data</em> (More → Account &amp; data → Delete all data; this applies to every phone connected to the same account) or by uninstalling the app; delete the Google Drive data as described above. No copy remains with us because we never receive it.</p>
 
       <h2><span class="n">7.</span>Changes and contact</h2>
       <p>We may update this policy; the latest version is always on this page. Contact: <a href="mailto:sandy.pradana8886@gmail.com">sandy.pradana8886@gmail.com</a></p>
